@@ -47,8 +47,8 @@ Open `notebooks/fabric_classifier_colab.ipynb` in [Google Colab](https://colab.r
 ### Option 2: On your computer
 
 ```bash
-git clone https://github.com/<your-username>/fabric-pattern-classifier.git
-cd fabric-pattern-classifier
+git clone https://github.com/aliza-javed/Fabric-Pattern-Classifier-project.git
+cd Fabric-Pattern-Classifier-project
 pip install -r requirements.txt
 
 # test with demo images
@@ -104,7 +104,7 @@ fabric-pattern-classifier/
 
 - [ ] Collect 100+ photos per class and try `--fine-tune`
 - [ ] Add Pakistani patterns: block print, ajrak, chikankari
-- [ ] Combine with [Rang Saathi](https://github.com/<your-username>/rang-saathi): pattern **and** colour in one app
+- [ ] Combine with [Rang Saathi](https://github.com/aliza-javed/rang-saathi): pattern **and** colour in one app
 - [ ] Turn it into a web app with Gradio
 
 ## 🛠️ Built with
