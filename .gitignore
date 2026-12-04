@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+
+# photos and trained models are large; keep them out of Git
+data/*/
+demo_data/
+outputs/
